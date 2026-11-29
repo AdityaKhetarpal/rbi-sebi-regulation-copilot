@@ -7,7 +7,7 @@ import type { Doc, TestReport } from "@/lib/types";
 import Kpis from "@/components/Kpis";
 import DocBars from "@/components/DocBars";
 
-export const metadata: Metadata = { title: "Results · Regulation Copilot" };
+export const metadata: Metadata = { alternates: { canonical: "/results" }, title: "Results · Regulation Copilot" };
 
 const pct = (v: number | null | undefined) => (v === null || v === undefined ? "–" : `${Math.round(v)}%`);
 

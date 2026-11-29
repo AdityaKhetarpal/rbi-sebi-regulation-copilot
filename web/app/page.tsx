@@ -4,6 +4,9 @@ import Kpis from "@/components/Kpis";
 import PipelineStrip from "@/components/PipelineStrip";
 import meta from "@/public/data/meta.json";
 
+// The home page is the canonical address for "/" (each page sets its own)
+export const metadata = { alternates: { canonical: "/" } };
+
 export default function Home() {
   return (
     <>

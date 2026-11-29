@@ -1,0 +1,17 @@
+# RBI/SEBI Regulation Copilot
+
+> Ask questions about RBI and SEBI rules and get answers from the official documents, with page citations.
+
+Built by Aditya Khetarpal (portfolio: https://adityakhetarpal.vercel.app). Source code: https://github.com/AdityaKhetarpal/rbi-sebi-regulation-copilot
+
+## Pages
+
+- [Ask](https://rbi-sebi-regulation-copilot.vercel.app/): Ask a question about RBI/SEBI rules; the answer quotes the official Master Direction with the page number, or says it could not find it
+- [Results](https://rbi-sebi-regulation-copilot.vercel.app/results): How well retrieval and answers were tested, with the test report
+- [How it works](https://rbi-sebi-regulation-copilot.vercel.app/how-it-works): The RAG pipeline in 8 steps: PDFs, chunking, embeddings, retrieval, grounded answers and citations
+
+## About the author
+
+- [Aditya Khetarpal, portfolio](https://adityakhetarpal.vercel.app): data, business and AI analyst projects
+- [GitHub](https://github.com/AdityaKhetarpal)
+- [LinkedIn](https://www.linkedin.com/in/adityakhetarpal)

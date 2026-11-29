@@ -11,7 +11,7 @@ import meta from "@/public/data/meta.json";
 import report from "@/public/data/eval.json";
 import type { Chunk, Doc, TestReport } from "@/lib/types";
 
-export const metadata: Metadata = { title: "How it works · Regulation Copilot" };
+export const metadata: Metadata = { alternates: { canonical: "/how-it-works" }, title: "How it works · Regulation Copilot" };
 
 const QUESTION = "How often must KYC be updated for high-risk customers?";
 const OFF_TOPIC = "What is the current repo rate?";
