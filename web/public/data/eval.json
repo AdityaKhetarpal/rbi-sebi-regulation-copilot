@@ -11,7 +11,7 @@
    "kind": "fact",
    "question": "How often must KYC be updated for high-risk customers?",
    "method": "quote (no AI)",
-   "answer": "However, the bank shall carry out periodic updation at least once in every two years for high-risk customers, once in every eight years for medium risk customers and once in every 10 years for low-risk customers from the date of opening of the account / last KYC updation. [1] (2) Notwithstanding the provisions given above, in respect of an individual customer who is categorised as low-risk, the bank shall allow all transactions and ensure the updation of KYC within one year of its falling due for KYC or up to June 30, 2026, whichever is later. [1]",
+   "answer": "However, the bank shall carry out periodic updation at least once in every two years for high-risk customers, once in every eight years for medium risk customers and once in every 10 years for low-risk customers from the date of opening of the account / last KYC updation. [1] Also, whenever the bank obtains additional or updated information from any customer as per clause (10) below in this paragraph or Rule 9 (1C) of the PML Rules, the bank shall within seven days or within such period as may be notified by the Central Government, furnish the updated information to CKYCR, which shall update the KYC records of the existing customer in CKYCR. [4]",
    "found": true,
    "right": true
   },
@@ -38,7 +38,7 @@
    "kind": "fact",
    "question": "What is the maximum amount that can be loaded in a small PPI in a month?",
    "method": "quote (no AI)",
-   "answer": "11 d) The amount loaded in such PPIs during any month shall not exceed Rs.10,000 and the total amount loaded during the financial year shall not exceed Rs.1,20,000; [1] d) Amount loaded in such PPIs during any month shall not exceed Rs.10,000/- and the total amount loaded during the financial year shall not exceed Rs.1,20,000/-; [4]",
+   "answer": "d) The amount loaded in such PPIs during any month shall not exceed Rs.10,000 and the total amount loaded during the financial year shall not exceed Rs.1,20,000; [1] d) Amount loaded in such PPIs during any month shall not exceed Rs.10,000/- and the total amount loaded during the financial year shall not exceed Rs.1,20,000/-; [4]",
    "found": true,
    "right": true
   },
@@ -47,7 +47,7 @@
    "kind": "fact",
    "question": "What is the total amount that can be loaded in a small PPI during a financial year?",
    "method": "quote (no AI)",
-   "answer": "11 d) The amount loaded in such PPIs during any month shall not exceed Rs.10,000 and the total amount loaded during the financial year shall not exceed Rs.1,20,000; [1] d) Amount loaded in such PPIs during any month shall not exceed Rs.10,000/- and the total amount loaded during the financial year shall not exceed Rs.1,20,000/-; [3]",
+   "answer": "d) The amount loaded in such PPIs during any month shall not exceed Rs.10,000 and the total amount loaded during the financial year shall not exceed Rs.1,20,000; [1] d) Amount loaded in such PPIs during any month shall not exceed Rs.10,000/- and the total amount loaded during the financial year shall not exceed Rs.1,20,000/-; [2]",
    "found": true,
    "right": true
   },
@@ -106,5 +106,5 @@
    "right": true
   }
  ],
- "run_on": "2026-11-23"
+ "run_on": "2026-11-30"
 }

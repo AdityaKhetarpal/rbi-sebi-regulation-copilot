@@ -13,11 +13,11 @@
   "file": "RBI_KYC_Master_Direction.pdf",
   "regulator": "RBI",
   "title": "KYC Master Direction",
-  "official_title": "Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025 (Updated as on October 1, 2026)",
+  "official_title": "Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025 (Updated as on November 27, 2026)",
   "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/169MD.PDF",
-  "pages": 101,
-  "empty_pages": 2,
-  "chunks": 170
+  "pages": 103,
+  "empty_pages": 1,
+  "chunks": 179
  },
  {
   "file": "RBI_PPI_Master_Direction.pdf",
@@ -27,7 +27,7 @@
   "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/82MDPPIS2708202181CF0A6FCD1B47B88CAE8E92A228B160.PDF",
   "pages": 40,
   "empty_pages": 0,
-  "chunks": 70
+  "chunks": 72
  },
  {
   "file": "RBI_Payment_Aggregators.pdf",
