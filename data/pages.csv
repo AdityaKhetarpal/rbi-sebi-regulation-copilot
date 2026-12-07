@@ -868,38 +868,39 @@ RBI_KYC_Master_Direction.pdf,RBI,KYC Master Direction,1,"
   RESERVE BANK OF INDIA     
  
 RBI/DOR/2025-26/169 
-DOR.AML.REC.No.88/14.01.002/2025-26                                    November 28, 2025 
-                                                                            
+DOR.AML.REC.No.88/14.01.002/2025-26                                     November 28, 2025 
+                                                                             
 Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 
 2025 (Updated as on November 27, 2026) 
  
 Table of Contents 
  
-Chapter I – Preliminary .................................................................................................. 4 
-A. Short Title and Commencement. .............................................................................. 4 
-B. Applicability ............................................................................................................... 4 
-C. Definitions .................................................................................................................. 4 
-Chapter II – General ..................................................................................................... 17 
+Chapter I – Preliminary .................................................................................................... 4 
+A. Short Title and Commencement. ............................................................................... 4 
+B. Applicability ................................................................................................................. 4 
+C. Definitions .................................................................................................................... 4 
+Chapter II – General ....................................................................................................... 17 
 A. Board of Directors / Policies related guidelines: ................................................... 17 
-B. Other General Guidelines: ...................................................................................... 19 
+B. Other General Guidelines: ........................................................................................ 19 
 Chapter III- Customer Acceptance policy………………………………………………….21 
-Chapter IV – Risk Management ................................................................................... 23 
-Chapter V – Customer Identification Procedure (CIP) ............................................... 24 
+Chapter IV – Risk Management .................................................................................... 23 
+Chapter V – Customer Identification Procedure (CIP) ................................................ 24 
 Chapter VI – Customer Due Diligence (CDD) Procedure ........................................... 26 
-A. CDD Procedure in case of Individuals .................................................................... 26 
-B. CDD Measures for Sole Proprietary firms .............................................................. 37 
-C. CDD Measures for Legal Entities ............................................................................ 38 
-D. Identification of Beneficial Owner ........................................................................... 40 
-E.  On-going Due Diligence .......................................................................................... 41 
-F. Enhanced and Simplified Due Diligence Procedure .............................................. 46 
-F.1 Enhanced Due Diligence .................................................................................... 46 
-F.2 Simplified Due Diligence .................................................................................... 49 
-Chapter VII – Record Management ............................................................................. 53 
+A. CDD Procedure in case of Individuals ..................................................................... 26 
+B. CDD Measures for Sole Proprietary firms ............................................................... 37 
+C. CDD Measures for Legal Entities ............................................................................. 38 
+D. Identification of Beneficial Owner ............................................................................ 40 
+E.  On-going Due Diligence ........................................................................................... 41 
+F. Enhanced and Simplified Due Diligence Procedure ............................................... 46 
+F.1 Enhanced Due Diligence ..................................................................................... 46 
+F.2 Simplified Due Diligence ..................................................................................... 49 
+Chapter VII – Record Management ............................................................................... 53 
 Chapter VIII – Reporting Requirements to Financial Intelligence Unit – India ......... 55 
 Chapter IX – Requirements/obligations under International Agreements - 
-Communications from International Agencies .......................................................... 56 
-Chapter X – Other Instructions ................................................................................... 60 
-",208
+Communications from International Agencies ........................................................... 56 
+Chapter X – Other Instructions ..................................................................................... 60 
+Chapter XI – Repeal and Other Provisions .................................................................. 75 
+",217
 RBI_KYC_Master_Direction.pdf,RBI,KYC Master Direction,2," 
  
  
@@ -907,15 +908,14 @@ RBI_KYC_Master_Direction.pdf,RBI,KYC Master Direction,2,"
  
 2 
  
-Chapter XI – Repeal and Other Provisions ................................................................. 75 
-A. Repeal and saving ................................................................................................... 75 
-B. Application of other laws not barred ...................................................................... 75 
-C. Interpretation ........................................................................................................... 75 
-Annex – I ....................................................................................................................... 77 
-Annex – II ...................................................................................................................... 91 
+A. Repeal and saving ..................................................................................................... 75 
+B. Application of other laws not barred ....................................................................... 75 
+C. Interpretation ............................................................................................................. 75 
+Annex – I ......................................................................................................................... 77 
+Annex – II ........................................................................................................................ 91 
  
  
-",39
+",30
 RBI_KYC_Master_Direction.pdf,RBI,KYC Master Direction,3," 
  
  
@@ -1297,7 +1297,7 @@ servicing the account.
 (ix) ‘KYC Templates’ means templates prepared to facilitate collating and reporting 
  
 2 Inserted with effect from November 27, 2026 vide Reserve Bank of India (Commercial Banks – Know Your 
-Customer) Second Amendment Directions, 2026 dated November 2, 2026. 
+Customer) Second Amendment Directions, 2026 dated November 27, 2026. 
 ",366
 RBI_KYC_Master_Direction.pdf,RBI,KYC Master Direction,13," 
  
@@ -1551,9 +1551,9 @@ Act and the Rules.
 (2) The bank shall communicate the name, designation, address and the contact 
 details of the Designated Director to the FIU-IND and RBI. 
  
-3 Substituted w.e.f. October 1, 2026 consequent to Reserve Bank of India (Commercial Banks-
+3 Substituted w.e.f. October 1, 2026 consequent to Reserve Bank of India (Commercial Banks -
 Governance) Amendment Directions, 2026 
-",294
+",295
 RBI_KYC_Master_Direction.pdf,RBI,KYC Master Direction,20," 
  
  
@@ -2318,7 +2318,7 @@ customer is acting on behalf of another person as trustee / nominee or any other
 intermediary. In such cases, the bank shall obtain satisfactory evidence of the identity 
 of the intermediaries and of the persons on whose behalf they are acting, as well as 
 details of the nature of the trust or other arrangements in place. 
-E.  On-going Due Diligence 
+E. On-going Due Diligence 
 39. The bank shall undertake ongoing due diligence of customers to ensure that their 
 transactions are consistent with their knowledge about the customers, customers’ 
 business and risk profile, the source of funds / wealth. 
@@ -2551,7 +2551,7 @@ than customer onboarding in terms of paragraph 25): Non-face-to-face onboarding
 facilitates the bank to establish a relationship with the customer without meeting the 
 customer physically or through V-CIP. Such non-face-to-face modes for the purpose 
 of this paragraph include use of digital channels such as CKYCR, DigiLocker, 
-equivalent e-document, etc., and non- digital modes such as obtaining copy of OVD 
+equivalent e-document, etc., and non-digital modes such as obtaining copy of OVD 
 certified by additional certifying authorities as allowed for NRIs and PIOs. The bank 
 shall undertake the following EDD measures for non-face-to-face customer onboarding 
 (other than customer onboarding in terms of paragraph 25): 
@@ -2578,7 +2578,7 @@ the customer is verified in face-to-face manner or through V-CIP.
 45. Accounts of Politically Exposed Persons (PEPs) 
 (1) The bank shall have the option of establishing a relationship with PEPs (whether 
 as customer or beneficial owner) provided that, apart from performing normal customer 
-",361
+",360
 RBI_KYC_Master_Direction.pdf,RBI,KYC Master Direction,48," 
  
  
@@ -2672,6 +2672,7 @@ Provided that the bank shall obtain an undertaking from FPIs or the Global Custo
 acting on behalf of the FPI that as and when required, the exempted documents as 
 detailed in (2) below will be submitted. 
 (2) KYC documents for eligible FPIs under PIS: 
+ 
 FPI Type 
 Document Type 
 Category I 
@@ -2843,33 +2844,26 @@ Attorney granted to Global Custodian/Local Custodian in lieu of Board Resolution
 Category 
 Eligible Foreign Investors 
 I. 
-Government and Government related foreign investors such 
-as Foreign Central Banks, Governmental Agencies, 
-Sovereign  Wealth  Funds,  International/  Multilateral 
-Organisations/ Agencies. 
+Government and Government related foreign investors such as 
+Foreign Central Banks, Governmental Agencies, Sovereign  Wealth 
+Funds,  International/  Multilateral Organisations/ Agencies. 
 II. 
-Appropriately regulated broad based funds such as Mutual 
-Funds,  Investment  Trusts,  Insurance / Reinsurance 
-Companies, Other Broad Based Funds etc. 
-Appropriately regulated entities such as Banks, Asset 
-Management Companies, Investment Managers/ Advisors, 
-Portfolio Managers etc. 
-Broad 
-based 
-funds 
-whose 
-investment 
-manager 
-is 
-appropriately regulated. 
+Appropriately regulated broad based funds such as Mutual  Funds, 
+Investment  Trusts,  Insurance / Reinsurance Companies, Other 
+Broad Based Funds etc. 
+Appropriately regulated entities such as Banks, Asset Management 
+Companies, Investment Managers/ Advisors, Portfolio Managers 
+etc. 
+Broad based funds whose investment manager is appropriately 
+regulated. 
 University Funds and Pension Funds. 
-University related Endowments already registered with SEBI 
-as FII/Sub Account. 
+University related Endowments already registered with SEBI as 
+FII/Sub Account. 
 III. 
-All other eligible foreign investors investing in India under PIS 
-route not eligible under Category I and II such as 
-Endowments,  Charitable  Societies/Trust,  Foundations, 
-Corporate Bodies, Trusts, Individuals, Family Offices, etc. 
+All other eligible foreign investors investing in India under PIS route 
+not eligible under Category I and II such as Endowments, 
+Charitable  Societies/Trust,  Foundations, Corporate Bodies, Trusts, 
+Individuals, Family Offices, etc. 
 ",157
 RBI_KYC_Master_Direction.pdf,RBI,KYC Master Direction,53," 
  
@@ -2953,7 +2947,7 @@ Report Validation Utility developed to assist reporting entities in the preparat
 prescribed reports. The bank which is yet to install / adopt suitable technological 
 tools for extracting CTR / STR from its live transaction data shall make use of the 
 editable electronic utilities to file electronic Cash Transaction Reports (CTR) / 
-Suspicious Transaction Reports (STR) which FIU- IND has placed on its website.  
+Suspicious Transaction Reports (STR) which FIU-IND has placed on its website.  
 The Principal Officer of the bank, shall have suitable arrangement to cull out the 
 transaction details from branches which are yet to be computerised and to feed 
 the data into an electronic file with the help of the editable electronic utilities of CTR 
@@ -2970,7 +2964,7 @@ However, such confidentiality requirement shall not inhibit sharing of informati
 under paragraph 8 of these Directions of any analysis of transactions and activities 
 which appear unusual, if the bank has done any such analysis. 
 55. To identify and report suspicious transactions effectively, the bank shall implement 
-",407
+",406
 RBI_KYC_Master_Direction.pdf,RBI,KYC Master Direction,56," 
  
  
@@ -3080,7 +3074,7 @@ CNO, the bank shall, without delay, take necessary action to comply with the Ord
 an individual / entity regarding unfreezing, along with full details of the asset frozen, as 
 given by the applicant, to the CNO by email, FAX and by post, within two working days. 
 58. The bank shall verify every day, the ‘UNSCR 1718 Sanctions List of Designated 
-Individuals and Entities‘, as available at https://www.mea.gov.in/Implementation- of-
+Individuals and Entities‘, as available at https://www.mea.gov.in/Implementation-of-
 UNSC-Sanctions-DPRK.htm, to take into account any modifications to the list in terms 
 of additions, deletions or other changes and also ensure compliance with the 
 ‘Implementation of Security Council Resolution on Democratic People’s Republic of 
@@ -3102,7 +3096,7 @@ relationships and transactions with natural and legal persons (including financi
 institutions) from countries for which this is called for by the FATF.  
 (2) The bank shall give special attention to business relationships and transactions with 
 persons (including legal persons and other financial institutions) from or in countries 
-",374
+",373
 RBI_KYC_Master_Direction.pdf,RBI,KYC Master Direction,59," 
  
  
@@ -3256,10 +3250,10 @@ CKYCR are current and compliant with the PML Act, 2002 / PML Rules, 2005. The
 bank downloading and relying on KYC records downloaded from the CKCYR shall 
 remain responsible for all aspects of CDD procedure and provisions of these Directions, 
  
-5Inserted with effect from December 29, 2025 vide Reserve Bank of India (Commercial Banks – Know Your 
+5 Inserted with effect from December 29, 2025 vide Reserve Bank of India (Commercial Banks – Know Your 
 Customer) Amendment Directions, 2025 dated December 29, 2025 
  
-",355
+",356
 RBI_KYC_Master_Direction.pdf,RBI,KYC Master Direction,63," 
  
  
@@ -3730,9 +3724,9 @@ Chapter XI – Repeal and Other Provisions
 A. Repeal and saving 
 80. With the issue of these Directions, the existing Directions, instructions, and 
 guidelines relating to Know Your Customer as applicable to Commercial Banks stand 
-repealed, as communicated vide circular DOR.RRC.REC.302/33-01-010/2025-26 dated 
-November 28, 2025. The Directions, instructions, and guidelines repealed prior to the 
-issuance of these Directions shall continue to remain repealed. 
+repealed, as communicated vide circular DOR.RRC.REC.302/33-01-010/2025-26 
+dated November 28, 2025. The Directions, instructions, and guidelines repealed prior 
+to the issuance of these Directions shall continue to remain repealed. 
 81. Notwithstanding such repeal, any action taken or purported to have been taken, or 
 initiated under the repealed Directions, instructions, or guidelines shall continue to be 
 governed by the provisions thereof. All approvals or acknowledgments granted under 
@@ -3766,7 +3760,7 @@ RBI_KYC_Master_Direction.pdf,RBI,KYC Master Direction,76,"
  
 Directions given by the RBI shall be final and binding. 
  
-(R Sathish ) 
+(R Sathish) 
 Chief General Manager 
  
  
@@ -3791,7 +3785,7 @@ Chief General Manager
  
  
  
-",17
+",16
 RBI_KYC_Master_Direction.pdf,RBI,KYC Master Direction,77," 
  
  
@@ -3984,7 +3978,7 @@ complete details of the financial assets or economic resources of the nature of
 immovable property to the Central [designated] Nodal Officer for the UAPA without 
 delay at Fax No. 011-23092551 and also convey over telephone No. 011-23092548. 
 The particulars apart from being sent by post would necessarily be conveyed on email 
-id: jsctcr-mha@gov.in .    
+id: jsctcr-mha@gov.in.    
 6.3 The UAPA Nodal Officer of the State/UT may cause such inquiry to be conducted 
 by the State Police so as to ensure that the particulars sent by the Registrar performing 
 the work of registering immovable properties are indeed of these designated 
@@ -3992,7 +3986,7 @@ individuals/entities. This verification shall be completed without delay and sha
 conveyed within 24 hours of the verification, if it matches with the particulars of the 
 designated individual/entity to the Central [designated] Nodal Officer for the UAPA at 
 the given Fax, telephone numbers and also on the email id. 
-",379
+",378
 RBI_KYC_Master_Direction.pdf,RBI,KYC Master Direction,82," 
  
  
@@ -4407,7 +4401,7 @@ Department of Revenue
 *** 
 New Delhi, dated the 1st September, 2023 
 ORDER 
-Subject: - Procedure for implementation of Section 12A of “The Weapons of 
+ Subject: - Procedure for implementation of Section 12A of “The Weapons of 
 Mass Destruction and their Delivery Systems (Prohibition of Unlawful Activities) 
 Act, 2005” . 
 Section 12A of The Weapons of Mass Destruction and their Delivery Systems 
@@ -4432,9 +4426,9 @@ Government shall have power to—
 a) 
 freeze, seize or attach funds or other financial assets or economic 
 resources— 
-i.owned or controlled, wholly or jointly, directly or indirectly, by such person; or  
-ii.held by or on behalf of, or at the direction of, such person; or  
-iii.derived or generated from the funds or other assets owned or controlled, directly or 
+i. owned or controlled, wholly or jointly, directly or indirectly, by such person; or  
+ii. held by or on behalf of, or at the direction of, such person; or  
+iii. derived or generated from the funds or other assets owned or controlled, directly or 
 indirectly, by such person;  
 prohibit 
 any 
@@ -4446,7 +4440,7 @@ financial
 assets 
 or 
 economic 
-",265
+",268
 RBI_KYC_Master_Direction.pdf,RBI,KYC Master Direction,92," 
  
  
@@ -4464,11 +4458,11 @@ II In order to ensure expeditious and effective implementation of the provisions
 Section 12A of the Act, the procedure is outlined below. 
 1. Appointment and communication details of Section 12A Nodal Officers:   
 1.1  In exercise of the powers conferred under Section 7(1) of the Act, the Central 
-Government assigns   Director, FIU-India, Department of Revenue, Ministry of 
-Finance, as the authority to exercise powers under Section 12A of the Act. The 
-Director, FIU-India shall be hereby referred to as the Central Nodal Officer (CNO) for 
-the purpose of this order. [Telephone Number: 011- 23314458, 011- 23314435, 011-
-23314459 (FAX), email address: dir@fiuindia.gov.in].  
+Government assigns Director, FIU-India, Department of Revenue, Ministry of Finance, 
+as the authority to exercise powers under Section 12A of the Act. The Director, FIU-
+India shall be hereby referred to as the Central Nodal Officer (CNO) for the purpose of 
+this order. [Telephone Number: 011-23314458, 011-23314435, 011-23314459 
+(FAX), email address: dir@fiuindia.gov.in].  
 1.2 Regulator under this order shall have the same meaning as defined in Rule 2(fa) 
 of Prevention of Money-Laundering (Maintenance of Records) Rules, 2005. Reporting 
 Entity (RE) shall have the same meaning as defined in Section 2 (1) (wa) of Prevention 
@@ -4485,7 +4479,7 @@ implementation of Section 12A of the Act.
 1.4 The CNO shall maintain an updated list of all Nodal Officers, and share the updated 
 list with all Nodal Officers periodically. The CNO shall forward the updated list of all 
 Nodal Officers to all REs. 
-",391
+",389
 RBI_KYC_Master_Direction.pdf,RBI,KYC Master Direction,93," 
  
  
@@ -4573,18 +4567,18 @@ RBI_KYC_Master_Direction.pdf,RBI,KYC Master Direction,95,"
 95 
  
 4.1 The Registrars performing work of registration of immovable properties shall -- 
-i.Verify if the particulars of the entities/individual, party to the transactions, match with 
+i. Verify if the particulars of the entities/individual, party to the transactions, match with 
 the particulars of the designated list, and, in case of match, shall not carry out such 
 transaction and immediately inform the details with full particulars of the assets or 
 economic resources involved to the State Nodal Officer, without delay. 
-ii.Verify from the records in their respective jurisdiction, without delay, on given 
+ii. Verify from the records in their respective jurisdiction, without delay, on given 
 parameters, if the details match with the details of the individuals and entities in the 
 designated list. In case, the designated individuals/entities are holding financial assets 
 or economic resources of the nature of immovable property, and if any match with the 
 designated individuals/entities is found, the Registrar shall immediately inform the 
 details with full particulars of the assets or economic resources involved to the State 
 Nodal Officer, without delay. 
-iii.In case there are reasons to believe beyond doubt that assets that are held by an 
+iii. In case there are reasons to believe beyond doubt that assets that are held by an 
 individual/entity would fall under the purview of clause (a) or (b) of sub-section (2) of 
 Section 12A, Registrar shall prevent such individual/entity from conducting 
 transactions, under intimation to the State Nodal Officer by email, FAX and by post , 
@@ -4604,7 +4598,7 @@ held for the benefit of, the designated individuals/entities, an order to freeze
 assets under Section 12A would be issued by the CNO without delay and be conveyed 
 electronically to the concerned Registrar performing the work of registering immovable 
 properties, and to FIU under intimation to the concerned State Nodal Officer. The CNO 
-",397
+",400
 RBI_KYC_Master_Direction.pdf,RBI,KYC Master Direction,96," 
  
  
